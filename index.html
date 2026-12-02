@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BGMI SCRIMS | Play. Compete. Win.</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                BGMI <span>SCRIMS</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#scrims">Scrims</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#slots-info">Slots &amp; IDP</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#standings">Standings</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#join">How To Join</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#maps">Maps</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rules">Rules</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="#register" class="btn btn-orange">
+                            Join Scrims
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-8 hero-content">
+
+                    <div class="hero-label">
+                        WELCOME TO BGMI SCRIMS
+                    </div>
+
+                    <h1>
+                        PLAY.<br>
+                        COMPETE.<br>
+                        <span>DOMINATE.</span>
+                    </h1>
+
+                    <p>
+                        Join the competitive BGMI community.
+                        Participate in daily scrims, improve your
+                        gameplay and compete with the best teams.
+                    </p>
+
+                    <div class="mt-4">
+                        <a href="#scrims" class="btn btn-orange me-2">
+                            Explore Scrims
+                        </a>
+
+                        <a href="#standings" class="btn btn-outline-light px-4 py-2">
+                            Points Table
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 hero-side">
+                    🎯
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- STATISTICS -->
+    <section class="container mt-5">
+        <div class="row g-3">
+
+            <div class="col-6 col-lg-3">
+                <div class="stats-box">
+                    <h2>24+</h2>
+                    <p>Team Slots</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stats-box">
+                    <h2>4</h2>
+                    <p>Players Per Team</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stats-box">
+                    <h2>3</h2>
+                    <p>Battle Maps</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <div class="stats-box">
+                    <h2>Daily</h2>
+                    <p>Scrims Events</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- UPCOMING SCRIMS -->
+    <section class="section" id="scrims">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    UPCOMING <span>SCRIMS</span>
+                </h2>
+                <p class="section-subtitle">
+                    Find your next match and compete with other teams.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- SCRIM 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="scrim-card">
+
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="status">REGISTRATION OPEN</span>
+                            <small class="text-secondary">01</small>
+                        </div>
+
+                        <h4>DAILY ERANGEL SCRIMS</h4>
+                        <p>Competitive squad scrims for BGMI teams.</p>
+
+                        <div class="scrim-info">
+                            <p>🗺 Map: Erangel</p>
+                            <p>🕒 Time: 9:00 PM IST</p>
+                            <p>👥 Mode: Squad (TPP)</p>
+                            <p>🎮 Slots: 24 Teams</p>
+                            <p>💰 Entry: Free</p>
+                        </div>
+
+                        <a href="#register" onclick="selectScrim('Daily Erangel Scrims')" class="btn btn-orange w-100 mt-3">
+                            Register Now
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- SCRIM 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="scrim-card">
+
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="status">REGISTRATION OPEN</span>
+                            <small class="text-secondary">02</small>
+                        </div>
+
+                        <h4>MIRAMAR SCRIMS</h4>
+                        <p>Show your skills in the desert battlefield.</p>
+
+                        <div class="scrim-info">
+                            <p>🗺 Map: Miramar</p>
+                            <p>🕒 Time: 10:00 PM IST</p>
+                            <p>👥 Mode: Squad (TPP)</p>
+                            <p>🎮 Slots: 24 Teams</p>
+                            <p>💰 Entry: Free</p>
+                        </div>
+
+                        <a href="#register" onclick="selectScrim('Miramar Scrims')" class="btn btn-orange w-100 mt-3">
+                            Register Now
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- SCRIM 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="scrim-card">
+
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="status">COMING SOON</span>
+                            <small class="text-secondary">03</small>
+                        </div>
+
+                        <h4>RONDO SCRIMS</h4>
+                        <p>Fast-paced battles for competitive teams.</p>
+
+                        <div class="scrim-info">
+                            <p>🗺 Map: Rondo</p>
+                            <p>🕒 Time: TBA</p>
+                            <p>👥 Mode: Squad (TPP)</p>
+                            <p>🎮 Slots: 24 Teams</p>
+                            <p>💰 Entry: Free</p>
+                        </div>
+
+                        <a href="#register" onclick="selectScrim('Rondo Scrims')" class="btn btn-outline-warning w-100 mt-3">
+                            Register Now
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TEAM REGISTRATION -->
+    <section class="section" id="register">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    REGISTER YOUR <span>SQUAD</span>
+                </h2>
+                <p class="section-subtitle">
+                    Submit your squad details and send directly via WhatsApp.
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="register-box">
+
+                        <div id="successAlert" class="alert alert-success d-none mb-4" role="alert">
+                            <strong>WhatsApp Ready!</strong> Your squad registration message has been prepared.
+                        </div>
+
+                        <form id="scrimForm">
+                            <div class="row g-3">
+
+                                <!-- Select Scrim -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Select Scrim *</label>
+                                    <select class="form-select" id="scrimSelect" required>
+                                        <option value="">-- Choose Match --</option>
+                                        <option value="Daily Erangel Scrims">Daily Erangel Scrims (9:00 PM)</option>
+                                        <option value="Miramar Scrims">Miramar Scrims (10:00 PM)</option>
+                                        <option value="Rondo Scrims">Rondo Scrims (Coming Soon)</option>
+                                    </select>
+                                </div>
+
+                                <!-- Team Name -->
+                                <div class="col-md-4">
+                                    <label class="form-label">Team Name *</label>
+                                    <input type="text" class="form-control" id="teamName" placeholder="e.g. Team Soul" required>
+                                </div>
+
+                                <!-- Team Tag -->
+                                <div class="col-md-2">
+                                    <label class="form-label">Tag *</label>
+                                    <input type="text" class="form-control" id="teamTag" placeholder="SOUL" maxlength="5" required>
+                                </div>
+
+                                <!-- Captain WhatsApp -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Captain WhatsApp Number *</label>
+                                    <input type="tel" class="form-control" id="whatsappNumber" placeholder="e.g. 9876543210" required>
+                                </div>
+
+                                <!-- Captain Discord / Instagram -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Discord / Instagram ID (Optional)</label>
+                                    <input type="text" class="form-control" id="socialId" placeholder="e.g. @captain_ig">
+                                </div>
+
+                                <hr class="my-3" style="border-color: #303640;">
+
+                                <!-- Player 1 (IGL) -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 1 (IGL) IGN *</label>
+                                    <input type="text" class="form-control player-ign" placeholder="In-Game Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 1 Character ID *</label>
+                                    <input type="number" class="form-control player-id" placeholder="5123456789" required>
+                                </div>
+
+                                <!-- Player 2 -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 2 IGN *</label>
+                                    <input type="text" class="form-control player-ign" placeholder="In-Game Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 2 Character ID *</label>
+                                    <input type="number" class="form-control player-id" placeholder="5123456789" required>
+                                </div>
+
+                                <!-- Player 3 -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 3 IGN *</label>
+                                    <input type="text" class="form-control player-ign" placeholder="In-Game Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 3 Character ID *</label>
+                                    <input type="number" class="form-control player-id" placeholder="5123456789" required>
+                                </div>
+
+                                <!-- Player 4 -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 4 IGN *</label>
+                                    <input type="text" class="form-control player-ign" placeholder="In-Game Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Player 4 Character ID *</label>
+                                    <input type="number" class="form-control player-id" placeholder="5123456789" required>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-orange w-100 py-3">
+                                        SEND REGISTRATION ON WHATSAPP
+                                    </button>
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SLOT LIST & MATCH INFO -->
+    <section class="section" id="slots-info">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    CONFIRMED <span>SLOTS</span> &amp; INFO
+                </h2>
+                <p class="section-subtitle">
+                    Verify your assigned slot, point system, and IDP release schedule.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Confirmed Slots List -->
+                <div class="col-lg-7">
+                    <div class="info-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0">TODAY'S SLOT LIST</h4>
+                            <span class="status">ERANGEL • 9:00 PM</span>
+                        </div>
+
+                        <div class="row g-2" id="slotListGrid"></div>
+                    </div>
+                </div>
+
+                <!-- Point System, IDP & MVP -->
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column gap-4 h-100">
+
+                        <!-- Point System & IDP -->
+                        <div class="info-card">
+                            <h4>POINT SYSTEM &amp; IDP</h4>
+                            <p class="small-muted mb-2">
+                                <strong>IDP Release:</strong> 15 minutes before match start in the WhatsApp Group.
+                            </p>
+                            <p class="small-muted mb-3">
+                                <strong>Finish Points:</strong> 1 Point per elimination/finish.
+                            </p>
+                            <div class="points-pill-wrap">
+                                <span class="points-pill">#1: 10 pts</span>
+                                <span class="points-pill">#2: 6 pts</span>
+                                <span class="points-pill">#3: 5 pts</span>
+                                <span class="points-pill">#4: 4 pts</span>
+                                <span class="points-pill">#5: 3 pts</span>
+                                <span class="points-pill">#6: 2 pts</span>
+                                <span class="points-pill">#7-#8: 1 pt</span>
+                            </div>
+                        </div>
+
+                        <!-- Weekly MVP Spotlight -->
+                        <div class="info-card mvp-card">
+                            <div class="mvp-tag">TOP FRAGGER SPOTLIGHT</div>
+                            <h4 class="mt-2 mb-1">SOUL_JONATHAN</h4>
+                            <p class="small-muted mb-0">
+                                Team: <strong>[SOUL] Team Soul</strong> • <strong>19 Finishes</strong> in Daily Scrims
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- POINTS TABLE / STANDINGS (STEP 5) -->
+    <section class="section" id="standings">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    SCRIMS <span>STANDINGS</span>
+                </h2>
+                <p class="section-subtitle">
+                    Auto-calculated standings from match-wise finish and placement points.
+                </p>
+            </div>
+
+            <div class="table-box">
+                <div class="row justify-content-end mb-3">
+                    <div class="col-md-4">
+                        <input type="text" id="teamSearch" class="form-control" placeholder="Search team or tag...">
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-dark table-hover align-middle mb-0" id="pointsTable">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Team</th>
+                                <th>Matches</th>
+                                <th>Finish Pts</th>
+                                <th>Place Pts</th>
+                                <th>Total Pts</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- HOW TO JOIN -->
+    <section class="section" id="join">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    HOW TO <span>JOIN</span>
+                </h2>
+                <p class="section-subtitle">
+                    Follow these simple steps to participate.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h5>CREATE YOUR TEAM</h5>
+                        <p>
+                            Create a squad of four players and
+                            decide your team name.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h5>CHECK SCRIMS</h5>
+                        <p>
+                            Visit our website and check the
+                            available scrims and schedules.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h5>REGISTER &amp; PLAY</h5>
+                        <p>
+                            Submit your team details, get your
+                            slot and join the match.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MAPS -->
+    <section class="section" id="maps">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    AVAILABLE <span>MAPS</span>
+                </h2>
+                <p class="section-subtitle">
+                    Choose your battlefield.
+                </p>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+                    <div class="map-card">
+                        <h5>ERANGEL</h5>
+                        <span>CLASSIC MAP</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="map-card">
+                        <h5>MIRAMAR</h5>
+                        <span>DESERT MAP</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="map-card">
+                        <h5>RONDO</h5>
+                        <span>COMPACT MAP</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- RULES -->
+    <section class="section" id="rules">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">
+                    RULES &amp; <span>REGULATIONS</span>
+                </h2>
+                <p class="section-subtitle">
+                    Follow the rules to maintain fair competition.
+                </p>
+            </div>
+
+            <div class="rules-box">
+
+                <div class="rule-item">
+                    <span>01.</span>
+                    Every team must have four registered players.
+                </div>
+
+                <div class="rule-item">
+                    <span>02.</span>
+                    Players must use their registered in-game IDs.
+                </div>
+
+                <div class="rule-item">
+                    <span>03.</span>
+                    Hacking, cheating and unfair practices are prohibited.
+                </div>
+
+                <div class="rule-item">
+                    <span>04.</span>
+                    Teams must join the room before the match starts.
+                </div>
+
+                <div class="rule-item">
+                    <span>05.</span>
+                    Follow the match schedule and organizer instructions.
+                </div>
+
+                <div class="rule-item">
+                    <span>06.</span>
+                    The organizer's published match decisions will apply.
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="container mb-5" id="contact">
+        <div class="cta">
+
+            <h2>READY TO ENTER THE BATTLE?</h2>
+
+            <p>
+                Bring your squad and compete in our upcoming BGMI scrims.
+            </p>
+
+            <a href="https://wa.me/919315869293" target="_blank" class="btn-dark-custom mt-2">
+                JOIN OUR COMMUNITY
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+                    <h4 class="navbar-brand">
+                        BGMI <span>SCRIMS</span>
+                    </h4>
+                    <p>
+                        An independent community platform for BGMI scrims.
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-md-end footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#scrims">Scrims</a>
+                    <a href="#register">Register</a>
+                    <a href="#slots-info">Slots &amp; IDP</a>
+                    <a href="#standings">Standings</a>
+                    <a href="#rules">Rules</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+            </div>
+
+            <hr style="border-color:#303640;">
+
+            <div class="text-center">
+                <p>
+                    © <span id="year"></span> BGMI SCRIMS.
+                    All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+merko ab batao step by step google sheet wala kaam kaise karna hai
+
+https://script.google.com/macros/s/AKfycbzE_ybd7086kxyN173_lDnoRAl0MAR41FtDroAaSyh8Ka9YT-E6yKSBQUD5WIbhZ2UZVg/exec
+
+https://script.google.com/macros/s/AKfycbzE_ybd7086kxyN173_lDnoRAl0MAR41FtDroAaSyh8Ka9YT-E6yKSBQUD5WIbhZ2UZVg/exec
+
+https://script.google.com/macros/s/AKfycbzE_ybd7086kxyN173_lDnoRAl0MAR41FtDroAaSyh8Ka9YT-E6yKSBQUD5WIbhZ2UZVg/exec
